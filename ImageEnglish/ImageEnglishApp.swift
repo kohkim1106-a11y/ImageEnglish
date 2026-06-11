@@ -11,7 +11,7 @@ import SwiftUI
 struct ImageEnglishApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            QuizFlowView()
         }
     }
 }

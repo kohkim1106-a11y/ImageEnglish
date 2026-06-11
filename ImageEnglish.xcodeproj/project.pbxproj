@@ -10,7 +10,6 @@
 		AF3A13832A4BFB8800D51852 /* ImageEnglishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3A13822A4BFB8800D51852 /* ImageEnglishApp.swift */; };
 		AF3A13852A4BFB8800D51852 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF3A13842A4BFB8800D51852 /* ContentView.swift */; };
 		AF3A13872A4BFB8B00D51852 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF3A13862A4BFB8B00D51852 /* Assets.xcassets */; };
-		AF3A138A2A4BFB8B00D51852 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AF3A13892A4BFB8B00D51852 /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -18,7 +17,6 @@
 		AF3A13822A4BFB8800D51852 /* ImageEnglishApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageEnglishApp.swift; sourceTree = "<group>"; };
 		AF3A13842A4BFB8800D51852 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AF3A13862A4BFB8B00D51852 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AF3A13892A4BFB8B00D51852 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,17 +52,8 @@
 				AF3A13822A4BFB8800D51852 /* ImageEnglishApp.swift */,
 				AF3A13842A4BFB8800D51852 /* ContentView.swift */,
 				AF3A13862A4BFB8B00D51852 /* Assets.xcassets */,
-				AF3A13882A4BFB8B00D51852 /* Preview Content */,
 			);
 			path = ImageEnglish;
-			sourceTree = "<group>";
-		};
-		AF3A13882A4BFB8B00D51852 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				AF3A13892A4BFB8B00D51852 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,7 +114,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AF3A138A2A4BFB8B00D51852 /* Preview Assets.xcassets in Resources */,
 				AF3A13872A4BFB8B00D51852 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
